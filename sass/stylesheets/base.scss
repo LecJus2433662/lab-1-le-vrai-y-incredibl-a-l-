@@ -1,0 +1,14 @@
+:root {
+    --dark-blue: #1f2933;
+    --dark-gray: #3a3f45;
+    --teal: #17bebb;
+    --light-gray: #f4f6f8;
+  }
+
+  body {
+    background-color: var(--light-gray);
+  }
+
+  .navbar {
+    background-color: var(--dark-blue);
+  }
